@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>KS Contracting & Cleaning Services</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+        }
+
+        header {
+            background: #0a3d62;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header img {
+            width: 100px;
+        }
+
+        nav {
+            background: #3c6382;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        .services {
+            background: #f1f2f6;
+        }
+
+        .contact {
+            background: #dff9fb;
+        }
+
+        .btn {
+            background: green;
+            color: white;
+            padding: 10px 15px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        footer {
+            background: #0a3d62;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <img src="logo.jpg">
+    <h1>KS Contracting & Cleaning Services</h1>
+    <p>Professional Services in Qatar & Overseas</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#team">Team</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        KS Contracting & Cleaning Services is based in Doha, Mansoura, Qatar.
+        We provide cleaning, manpower supply, and construction services locally
+        and overseas with professional staff and trusted service.
+    </p>
+</section>
+
+<section id="services" class="services">
+    <h2>Our Services</h2>
+    <ul>
+        <li>Cleaning Services</li>
+        <li>Manpower Supply</li>
+        <li>Construction Work</li>
+        <li>Overseas Recruitment</li>
+        <li>General Contracting</li>
+    </ul>
+</section>
+
+<section id="team">
+    <h2>Management</h2>
+    <p><b>CEO:</b> Kashif Jilani</p>
+    <p><b>Manager:</b> Talha Jilani</p>
+    <p><b>Planning Manager:</b> Zeeshan Nazir</p>
+</section>
+
+<section>
+    <h2>Our Work</h2>
+    <img src="company.jpg" width="300">
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p><b>Location:</b> Mansoura, Doha, Qatar</p>
+
+    <p><b>Qatar:</b> +974 50259045</p>
+    <p><b>Pakistan:</b> +92 305 9721561</p>
+
+    <br>
+
+    <a class="btn" href="https://wa.me/923059721561">WhatsApp Pakistan</a>
+    <a class="btn" href="https://wa.me/97450259045">WhatsApp Qatar</a>
+</section>
+
+<footer>
+    <p>© 2026 KS Contracting & Cleaning Services</p>
+</footer>
+
+</body>
+</html>
